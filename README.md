@@ -48,6 +48,7 @@ This taxonomy maps directly to the three primary application scenarios that orga
 
 | Date | Title | Paper |
 |:------:|:------|:------:|
+| 2026-11 | EvoMemState: Evolving Memory State for Personal Agents | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.03743) |
 | 2026-07 | MemRec: Collaborative Memory-Augmented Agentic Recommender System | [![Paper](https://img.shields.io/badge/Paper-6772E5?style=for-the-badge)](https://aclanthology.org/2026.acl-long.2061.pdf) |
 | 2026-04 | Memanto: Typed Semantic Memory with Information-Theoretic Retrieval for Long-Horizon Agents | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.22085) |
 | 2026-04 | StructMem: Structured Memory for Long-Horizon Behavior in LLMs | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.21748) |
