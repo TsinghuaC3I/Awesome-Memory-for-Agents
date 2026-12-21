@@ -234,6 +234,7 @@ This taxonomy maps directly to the three primary application scenarios that orga
 | 2024-07 | Human-like episodic memory for infinite context llms | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.09450) |
 | 2024-07 | AriGraph: Learning knowledge graph world models with episodic memory for LLM agents | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.04363) |
 | 2024-06 | QRMeM: Unleash the Length Limitation through Question then Reflection Memory Mechanism | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.13167) |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [ReMynd](https://remyndai.com) | - |
 
 ### Survey
 
